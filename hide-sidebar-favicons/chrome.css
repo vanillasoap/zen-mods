@@ -1,0 +1,27 @@
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+
+    @media (-moz-bool-pref: "mod.hide_sidebar_favicons.enabled") {
+
+        /* Normal tabs */
+        .zen-workspace-normal-tabs-section .tab-icon-stack .tab-icon-image {
+            display: none !important;
+        }
+
+        /* Optional compact spacing */
+        @media (-moz-bool-pref: "mod.hide_sidebar_favicons.compact") {
+            .zen-workspace-normal-tabs-section .tab-icon-stack {
+                width: 0 !important;
+                min-width: 0 !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+        }
+
+        /* Optional pinned tabs */
+        @media (-moz-bool-pref: "mod.hide_sidebar_favicons.hide_pinned") {
+            .zen-workspace-pinned-tabs-section .tab-icon-stack .tab-icon-image {
+                display: none !important;
+            }
+        }
+    }
+}

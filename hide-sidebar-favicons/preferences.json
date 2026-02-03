@@ -1,0 +1,20 @@
+[
+  {
+    "property": "mod.hide_sidebar_favicons.enabled",
+    "label": "Hide favicons in sidebar tabs",
+    "type": "checkbox",
+    "defaultValue": true
+  },
+  {
+    "property": "mod.hide_sidebar_favicons.hide_pinned",
+    "label": "Also hide pinned tab icons (may hide icon-only pins)",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.hide_sidebar_favicons.compact",
+    "label": "Compact mode (remove leftover spacing)",
+    "type": "checkbox",
+    "defaultValue": false
+  }
+]
